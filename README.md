@@ -16,7 +16,7 @@ directly from npm or GitHub, and transpiles and links it in the browser:
 
     npm run serve
 
-Then open http://localhost:1808
+Then open http://localhost:3000
 
 ## Make your own app
 
